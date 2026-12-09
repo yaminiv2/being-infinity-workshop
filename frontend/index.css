@@ -22,5 +22,18 @@
 #card button:hover{
     background-color: blueviolet;
     cursor: pointer;
-    
+
 }
+#navbar{
+    border-style: solid;
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 10px;
+    background-color: burlywood;
+}
+#navbar a{
+    text-decoration: none;
+    margin-right: 10px;
+}
+
+
